@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 # This is my university account
 
 🎓 MS CS (Machine Learning Track) at Columbia University.  
-💡 Interested in **Machine Learning, Artificial Intelligence, and Software Development**.  
+💡 Interested in **Multimodal NLP for Sentiment Analysis, Machine Learning for Finance**.  
 
 
 
