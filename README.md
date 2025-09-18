@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Sreeram-Ragha/Sreeram-Ragha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi there 👋, I'm Sreeram Raghammudi
+# This is my university account
+
+🎓 MS CS (Machine Learning Track) at Columbia University.  
+💡 Interested in **Machine Learning, Artificial Intelligence, and Software Development**.  
+
+
+
+
+
